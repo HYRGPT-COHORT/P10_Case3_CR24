@@ -1,0 +1,66 @@
+body { background: #f6f7f9; }
+.brand-bar { background: #111827; }
+
+/* Card */
+.error-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(17,24,39,.08);
+  padding: 48px 36px 40px;
+  margin-top: 20px;
+}
+
+/* Icon circle */
+.error-icon-wrap {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #f1f3f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+.error-icon { font-size: 36px; }
+
+/* Per-type icon colours */
+.error-icon-red   { color: #dc2626; }
+.error-icon-yellow{ color: #d97706; }
+.error-icon-blue  { color: #2563eb; }
+.error-icon-purple{ color: #7c3aed; }
+.error-icon-gray  { color: #6b7280; }
+.error-icon-green { color: #16a34a; }
+
+/* Code badge */
+.error-code-badge {
+  display: inline-block;
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 3px 14px;
+  letter-spacing: 1px;
+}
+
+/* Title */
+.error-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* Message */
+.error-message {
+  color: #6b7280;
+  font-size: 15px;
+}
+
+/* Path hint */
+.error-path {
+  font-size: 12px;
+  color: #9ca3af;
+  word-break: break-all;
+}

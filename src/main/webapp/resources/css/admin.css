@@ -1,0 +1,51 @@
+body { background:#f6f7f9; }
+
+.brand-bar { background:#111827; }
+
+.card-soft {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(17,24,39,.06);
+}
+
+/* Form helpers */
+.error { color:#c00; font-size:12px; }
+.form-control, .form-select { border-radius:10px; }
+
+.input-icon { position:relative; }
+.input-icon i {
+  position:absolute;
+  right:12px;
+  top:50%;
+  transform:translateY(-50%);
+  color:#9ca3af;
+}
+.btn-wide { border-radius:10px; padding:10px 14px; font-weight:600; }
+
+/* Dashboard icons */
+.icon-circle {
+  width:56px;height:56px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  background:#eef2ff;color:#1d4ed8;font-size:24px;
+  margin: 0 auto 12px auto;
+}
+.icon-circle.green { background:#ecfdf5; color:#046E38; }
+.metric { font-weight:600; }
+
+/* View Flights page tabs + badges */
+.tab-pill { border:1px solid #e5e7eb; border-radius:10px; padding:10px 12px; background:#fff; }
+.tab-pill.active { background:#eef2ff; border-color:#c7d2fe; color:#1d4ed8; }
+
+.table thead th { background:#e8f0ff; color:#111827; font-weight:600; }
+
+.badge-chip { background:#e0f2fe; color:#075985; border:1px solid #bae6fd; }
+.badge-chip.green { background:#dcfce7; color:#166534; border-color:#bbf7d0; }
+
+.pill-flight {
+  background:#0ea5e9;
+  color:#fff;
+  border-radius:8px;
+  padding:4px 10px;
+  font-weight:600;
+  display:inline-block;
+}

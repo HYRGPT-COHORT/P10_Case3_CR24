@@ -1,0 +1,6 @@
+<footer class="app-footer py-2 mt-4">
+  <div class="container d-flex justify-content-between small">
+    <div>Flight Reservation System</div>
+    <div>&copy; 2026 Flight Reservation. All rights reserved.</div>
+  </div>
+</footer>

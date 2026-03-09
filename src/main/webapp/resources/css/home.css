@@ -1,0 +1,8 @@
+body { background:#f6f7f9; }
+.brand-bar { background:#111827; }
+.card-soft { border: 1px solid #e5e7eb; border-radius: 12px; box-shadow: 0 2px 10px rgba(17,24,39,.06); }
+.error { color:#c00; font-size:12px; }
+.form-control { border-radius:10px; }
+.btn-wide { border-radius:10px; padding:10px 14px; font-weight:600; }
+.table thead th { background:#e8f0ff; color:#111827; font-weight:600; }
+.pill-flight { background:#0ea5e9; color:#fff; border-radius:8px; padding:4px 10px; font-weight:600; display:inline-block; }

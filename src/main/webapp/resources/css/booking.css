@@ -1,0 +1,133 @@
+/* Booking pages theme */
+body { background:#f5f6f8; }
+
+/* Top bar */
+.topbar { background:#1f242a; }
+.topbar .navbar-brand,
+.topbar .nav-link { color:#fff !important; opacity:.92; }
+.topbar .nav-link:hover { opacity:1; }
+
+/* Layout wrapper */
+.page-wrap { padding: 34px 0 52px; }
+
+/* Common booking card shell (bookFlight + addPassenger) */
+.card-shell {
+  max-width: 980px;
+  margin: 0 auto;
+  border: 0;
+  border-radius: 10px;
+  box-shadow: 0 10px 24px rgba(0,0,0,.08);
+  overflow: hidden;
+}
+.card-shell .card-header {
+  background:#fff;
+  border-bottom: 1px solid rgba(0,0,0,.08);
+  padding: 18px 22px;
+}
+.card-shell .card-body { padding: 22px; }
+
+/* Validation/help */
+.field-error { color:#c00; font-size:12px; margin-top: 6px; }
+.help-text { font-size: 12px; color:#6c757d; margin-top: 6px; }
+.subtle { color:#6c757d; font-size: 14px; margin-top: 2px; }
+
+/* Inputs */
+.form-control, .form-select { height: 44px; }
+
+/* Buttons */
+.btn-primary-wide { height: 52px; font-weight: 700; font-size: 20px; }
+.btn-secondary-wide { height: 52px; font-weight: 700; font-size: 20px; background:#6c757d; border-color:#6c757d; }
+.btn-lg-wide { height: 52px; font-weight: 700; font-size: 18px; }
+
+/* Progress bar */
+.progress-wrap { margin-top: 18px; }
+.progress { height: 10px; background:#e9ecef; border-radius: 999px; }
+.progress-bar { background:#cfd4da; }
+.progress-label { font-size: 14px; color:#6c757d; margin-top: 10px; }
+
+/* Booking confirmed page */
+.page-wrap.confirm { padding: 38px 0 56px; }
+
+.confirm-card {
+  max-width: 920px;
+  margin: 0 auto;
+  border: 2px solid #198754;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 24px rgba(0,0,0,.08);
+  background: #fff;
+}
+
+.confirm-head {
+  background: #198754;
+  color: #fff;
+  padding: 14px 20px;
+  font-weight: 700;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap: 10px;
+  font-size: 22px;
+}
+
+.plane {
+  font-size: 64px;
+  color: #198754;
+  line-height: 1;
+}
+
+.headline {
+  color:#198754;
+  font-weight: 700;
+  font-size: 22px;
+  margin-top: 10px;
+}
+
+.booking-pill {
+  background: #e8f2ff;
+  border: 1px solid #cfe2ff;
+  color: #0b5ed7;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 360px;
+  justify-content: center;
+}
+
+.tri .icon { font-size: 26px; }
+.tri .title { font-weight: 700; font-size: 14px; margin-top: 6px; }
+.tri .desc { color:#6c757d; font-size: 12px; margin-top: 2px; }
+
+.next-steps {
+  border: 1px solid rgba(0,0,0,.12);
+  border-radius: 10px;
+  padding: 14px 16px;
+  background:#fff;
+}
+.next-steps .hdr {
+  color:#6c757d;
+  font-weight: 700;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  margin-bottom: 8px;
+}
+.next-steps ul { margin: 0; padding-left: 0; list-style: none; }
+.next-steps li {
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  margin: 6px 0;
+  color:#6c757d;
+  font-size: 13px;
+}
+.next-steps li i { color:#198754; margin-top: 2px; }
+
+/* Booking pages can keep footer same as shared app footer, but if you want the old look: */
+.app-footer {
+  background:#1f242a; /* override shared footer background for booking pages */
+  color:#c9cdd2;
+}
